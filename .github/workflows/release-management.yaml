@@ -1,0 +1,31 @@
+name: Release Management
+on:
+  pull_request:
+    types:
+      - opened
+      - labeled
+      - unlabeled
+      - synchronize
+      - reopened
+  milestone:
+    types:
+      - closed
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+  packages: write
+jobs:
+  release-management:
+    name: Release Management
+    secrets: inherit
+    uses: WyriHaximus/github-workflows/.github/workflows/github-action-release-management.yaml@2053134a684b1a1f23b8329fb767e0e1a6e650b2 # v1.1.5
+    with:
+      milestone: ${{ github.event.milestone.title }}
+      description: ${{ github.event.milestone.description }}
+      mustCreateCommit: true
+      reTagOCIImage: true
+      preReleaseScript: |
+        sed -i 's/:master/:${{ github.event.milestone.title }}/g' action.yml
+        cat action.yml
+        git add action.yml

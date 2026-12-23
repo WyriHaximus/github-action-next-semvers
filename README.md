@@ -2,6 +2,9 @@
 
 GitHub Action that output the next version for major, minor, and patch version based on the given semver version.
 
+The action runs from a prebuilt image on `ghcr.io` for `linux/amd64` and `linux/arm64`, so it works on both x86 and
+ARM runners without building an image at the start of every job.
+
 ![Example output showing this action in action](images/output.png)
 
 ## Options

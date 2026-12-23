@@ -26,4 +26,4 @@ outputs:
     description: 'Next Patch Version (prefixed with v)'
 runs:
   using: 'docker'
-  image: 'Dockerfile'
+  image: 'docker://ghcr.io/wyrihaximus/github-action-next-semvers:master'
