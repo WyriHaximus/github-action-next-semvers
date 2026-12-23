@@ -1,5 +1,8 @@
 {
     "timeout": 120,
+    "minMsi": 100,
+    "minCoveredMsi": 100,
+    "ignoreMsiWithNoMutations": true,
     "source": {
         "directories": [
             "../../src"
