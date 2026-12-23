@@ -13,13 +13,19 @@ jobs:
   set-milestone:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4
+      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
         if: github.event.pull_request.milestone == null
+        with:
+          # checkout@v4 fetches no tags by default, so get-previous-tag found none and the milestone fell back to v1.1.0.
+          fetch-depth: 0
       - name: 'Get Previous tag'
         if: github.event.pull_request.milestone == null
         id: previousgittag
         continue-on-error: true
-        uses: "WyriHaximus/github-action-get-previous-tag@master"
+        uses: "WyriHaximus/github-action-get-previous-tag@83f26fea93bc7efcbca2eb5591f5eaaf66b8f206" # v2.1.0
+        with:
+          # Only full releases: v1 and v1.3 are moved on every release, so they'd often be the newest tag.
+          pattern: 'v[0-9]*.[0-9]*.[0-9]*'
         env:
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
       - run: |
