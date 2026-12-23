@@ -1,0 +1,29 @@
+{
+    "timeout": 120,
+    "source": {
+        "directories": [
+            "../../src"
+        ]
+    },
+    "logs": {
+        "text": "../../var/infection.log",
+        "summary": "../../var/infection-summary.log",
+        "json": "../../var/infection.json",
+        "perMutator": "../../var/infection-per-mutator.md",
+        "github": true
+    },
+    "mutators": {
+        "@default": true,
+        "ConcatOperandRemoval": {
+            "ignore": [
+                "WyriHaximus\\Github\\Actions\\NextSemVers\\Next::run"
+            ]
+        },
+        "Throw_": {
+            "ignore": [
+                "WyriHaximus\\Github\\Actions\\NextSemVers\\Next::run"
+            ]
+        }
+    },
+    "threads": 64
+}

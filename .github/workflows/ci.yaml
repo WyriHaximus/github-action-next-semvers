@@ -10,40 +10,9 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
-  composer-install:
-    runs-on: ubuntu-latest
-    container:
-      image: wyrihaximusnet/php:8.2-nts-alpine-slim-dev-root
-    steps:
-      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
-      - name: Cache composer packages
-        uses: actions/cache@0400d5f644dc74513175e3cd8d07132dd4860809 # v4.2.4
-        with:
-          path: ./vendor/
-          key: ${{ hashFiles('**/composer.json') }}-${{ hashFiles('**/composer.lock') }}
-      - name: Install Dependencies
-        run: composer install --ansi --no-progress --no-interaction --prefer-dist -o
-  qa:
-    strategy:
-      fail-fast: false
-      matrix:
-        qa: [cs, stan, psalm, unit, composer-require-checker, composer-unused]
-    needs: composer-install
-    runs-on: ubuntu-latest
-    container:
-      image: wyrihaximusnet/php:8.2-nts-alpine-slim-dev-root
-    steps:
-      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
-      - name: Cache composer packages
-        uses: actions/cache@0400d5f644dc74513175e3cd8d07132dd4860809 # v4.2.4
-        with:
-          path: ./vendor/
-          key: ${{ hashFiles('**/composer.json') }}-${{ hashFiles('**/composer.lock') }}
-      - name: Install Dependencies
-        run: (test -f vendor && true ) || composer install --ansi --no-progress --no-interaction --prefer-dist -o
-      - run: make ${{ matrix.qa }}
-        env:
-          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+  ci:
+    name: Continuous Integration
+    uses: WyriHaximus/github-workflows/.github/workflows/project.yaml@2053134a684b1a1f23b8329fb767e0e1a6e650b2 # v1.1.5
   lint-dockerfile:
     name: Lint Dockerfile
     runs-on: ubuntu-latest
@@ -222,6 +191,7 @@ jobs:
   tag-docker-image:
     name: Tag Docker image
     needs:
+      - ci
       - check-image-is-public
       - test
       - test-strict
