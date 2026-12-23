@@ -11,7 +11,13 @@ exit((function (): int {
         return 1;
     }
 
-    file_put_contents(getenv('GITHUB_OUTPUT'), Next::run($versionString, \getenv('INPUT_STRICT') === 'false' ? false : true), FILE_APPEND);
+    $outputFile = \getenv('GITHUB_OUTPUT');
+
+    if ($outputFile === false) {
+        return 1;
+    }
+
+    file_put_contents($outputFile, Next::run($versionString, \getenv('INPUT_STRICT') === 'false' ? false : true), FILE_APPEND);
 
     return 0;
 })());

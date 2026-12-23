@@ -4,19 +4,16 @@ declare(strict_types=1);
 
 namespace WyriHaximus\Tests\Github\Actions\NextSemVers;
 
+use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\Test;
 use Version\Exception\InvalidVersionString;
 use WyriHaximus\Github\Actions\NextSemVers\Next;
 use WyriHaximus\TestUtilities\TestCase;
 
-/**
- * @internal
- */
 final class NextTest extends TestCase
 {
-    /**
-     * @return iterable<string, array<string|bool>>
-     */
-    public function provideVersions(): iterable
+    /** @return iterable<string, array<string|bool>> */
+    public static function provideVersions(): iterable
     {
         // Define versions in the following format
         // yield 'INPUT VERSION' => [
@@ -108,10 +105,8 @@ final class NextTest extends TestCase
         ];
     }
 
-    /**
-     * @test
-     * @dataProvider provideVersions
-     */
+    #[Test]
+    #[DataProvider('provideVersions')]
     public function version(string $version, string $expectedMajor, string $expectedMinor, string $expectedPatch, bool $expectException): void
     {
         $strict = false;
@@ -125,10 +120,8 @@ final class NextTest extends TestCase
         self::assertStringContainsString('v_patch=v' . $expectedPatch, $output, 'v_patch');
     }
 
-    /**
-     * @test
-     * @dataProvider provideVersions
-     */
+    #[Test]
+    #[DataProvider('provideVersions')]
     public function strict(string $version, string $expectedMajor, string $expectedMinor, string $expectedPatch, bool $expectException): void
     {
         if ($expectException) {
@@ -146,9 +139,7 @@ final class NextTest extends TestCase
         self::assertStringContainsString('v_patch=v' . $expectedPatch, $output, 'v_patch');
     }
 
-    /**
-     * @test
-     */
+    #[Test]
     public function impossibleVersion(): void
     {
         self::expectException(InvalidVersionString::class);

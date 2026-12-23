@@ -9,14 +9,14 @@ use Version\Version;
 
 use function count;
 use function explode;
-use function strpos;
+use function str_contains;
 
 use const WyriHaximus\Constants\Numeric\ONE;
 use const WyriHaximus\Constants\Numeric\TWO;
 
 final class Next
 {
-    private const PRE_RELEASE_CHUNK_COUNT = 2;
+    private const int PRE_RELEASE_CHUNK_COUNT = 2;
 
     public static function run(string $versionString, bool $strict): string
     {
@@ -32,7 +32,7 @@ final class Next
             }
 
             // split versionString by '-' (in case it is a pre-release)
-            if (strpos($versionString, '-') !== false) {
+            if (str_contains($versionString, '-')) {
                 [$versionString, $preRelease] = explode('-', $versionString, self::PRE_RELEASE_CHUNK_COUNT);
                 $versionString               .= '.0-' . $preRelease;
             } else {
@@ -46,7 +46,7 @@ final class Next
 
         // if current version is a pre-release
         if ($version->isPreRelease()) {
-            // get current version by removing anything else (e.g., pre-release, build-id, ...)
+            // get current version by removing anything else (pre-release and build metadata)
             $version       = Version::from($version->getMajor(), $version->getMinor(), $version->getPatch());
             $wasPreRelease = true;
         }

@@ -1,14 +1,16 @@
 {
-  "name": "void/void",
-  "description": "void",
+  "name": "wyrihaximus/github-action-next-semvers",
+  "description": "GitHub Action that outputs the next major, minor, and patch version for a given semantic version",
   "license": "MIT",
+  "type": "project",
   "require": {
-    "php": "^8.2",
+    "php": "^8.5",
     "nikolaposa/version": "^4.1",
     "wyrihaximus/constants": "^1.6"
   },
   "require-dev": {
-    "wyrihaximus/test-utilities": "^14.1.0"
+    "wyrihaximus/makefiles": "^0.16.4",
+    "wyrihaximus/test-utilities": "^14.10.0"
   },
   "autoload": {
     "psr-4": {
@@ -23,22 +25,24 @@
   "config": {
     "allow-plugins": {
       "dealerdirect/phpcodesniffer-composer-installer": true,
-      "infection/extension-installer": true,
       "ergebnis/composer-normalize": true,
-      "icanhazstring/composer-unused": true
+      "infection/extension-installer": true,
+      "phpstan/extension-installer": true,
+      "wyrihaximus/makefiles": true,
+      "wyrihaximus/test-utilities": true
     },
     "platform": {
-      "php": "8.2.13"
+      "php": "8.5.13"
     },
     "preferred-install": "dist",
     "sort-packages": true
   },
   "scripts": {
     "post-install-cmd": [
-      "composer normalize || true"
+      "make on-install-or-update || true"
     ],
     "post-update-cmd": [
-      "composer normalize || true"
+      "make on-install-or-update || true"
     ]
   }
 }
