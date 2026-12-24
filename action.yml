@@ -5,7 +5,7 @@ branding:
   color: 'orange'
 inputs:
   version:
-    description: 'A SemVer version'
+    description: 'A SemVer version, or a monorepo tag like component/v1.2.3'
     required: true
   strict:
     description: 'Strict version validation, when turned off, the version is suffixed with `.0` until it contains 3 x `.`.'
@@ -24,6 +24,8 @@ outputs:
     description: 'Next Minor Version (prefixed with v)'
   v_patch:
     description: 'Next Patch Version (prefixed with v)'
+  prefix:
+    description: 'Everything before the version in a monorepo tag, for example component/ for component/v1.2.3, empty for other versions'
 runs:
   using: 'docker'
   image: 'docker://ghcr.io/wyrihaximus/github-action-next-semvers:master'
