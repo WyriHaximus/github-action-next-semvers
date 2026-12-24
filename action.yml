@@ -28,4 +28,4 @@ outputs:
     description: 'Everything before the version in a monorepo tag, for example component/ for component/v1.2.3, empty for other versions'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/wyrihaximus/github-action-next-semvers:master'
+  image: 'docker://ghcr.io/wyrihaximus/github-action-next-semvers:v1.3.0'
