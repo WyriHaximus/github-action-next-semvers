@@ -92,13 +92,14 @@ jobs:
         runner:
           - ubuntu-latest
           - ubuntu-24.04-arm # the one that catches an amd64-only image
-        # Expected values come from wyrihaximusgithubactions/next-semvers:v1.2.1, the image consumers use today.
+        # Expected values come from wyrihaximusgithubactions/next-semvers:v1.2.1, except for prefix, which it doesn't have.
         case:
           - { version: "1.2.3", strict: "true", major: "2.0.0", minor: "1.3.0", patch: "1.2.4" }
           - { version: "v1.2.3", strict: "true", major: "2.0.0", minor: "1.3.0", patch: "1.2.4" }
           - { version: "1.2.3-alpha", strict: "true", major: "2.0.0", minor: "1.3.0", patch: "1.2.3" }
           - { version: "v1.2", strict: "false", major: "2.0.0", minor: "1.3.0", patch: "1.2.1" }
           - { version: "v1", strict: "false", major: "2.0.0", minor: "1.1.0", patch: "1.0.1" }
+          - { version: "component/v1.2.3", strict: "true", major: "2.0.0", minor: "1.3.0", patch: "1.2.4", prefix: "component/" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Login to GitHub Container Registry
@@ -128,9 +129,11 @@ jobs:
           V_MAJOR: ${{ steps.semvers.outputs.v_major }}
           V_MINOR: ${{ steps.semvers.outputs.v_minor }}
           V_PATCH: ${{ steps.semvers.outputs.v_patch }}
+          PREFIX: ${{ steps.semvers.outputs.prefix }}
           EXPECTED_MAJOR: ${{ matrix.case.major }}
           EXPECTED_MINOR: ${{ matrix.case.minor }}
           EXPECTED_PATCH: ${{ matrix.case.patch }}
+          EXPECTED_PREFIX: ${{ matrix.case.prefix }}
         run: |
           failed=0
           check() {
@@ -147,6 +150,7 @@ jobs:
           check v_major "${V_MAJOR}" "v${EXPECTED_MAJOR}"
           check v_minor "${V_MINOR}" "v${EXPECTED_MINOR}"
           check v_patch "${V_PATCH}" "v${EXPECTED_PATCH}"
+          check prefix "${PREFIX}" "${EXPECTED_PREFIX}"
           exit "${failed}"
   test-strict:
     name: Test strict mode rejects partial versions (${{ matrix.runner }})

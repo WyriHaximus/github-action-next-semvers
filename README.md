@@ -17,7 +17,7 @@ The version we want to have the next versions for.
 
 * *Required*: `Yes`
 * *Type*: `string`
-* *Example*: `v1.2.3` or `1.2.3`
+* *Example*: `v1.2.3`, `1.2.3`, or `component/v1.2.3` (see [Monorepo tags](#monorepo-tags))
 
 ### strict
 
@@ -47,6 +47,36 @@ If your input is a pre-release, for example `1.2.3-alpha`, `patch` becomes the v
 * `v_major`: `v2.0.0`
 * `v_minor`: `v1.3.0`
 * `v_patch`: `v1.2.3`
+
+### Monorepo tags
+
+If your tags start with a path, like `component/v1.2.3`, the action uses everything after the last `/` as the version.
+The part before it goes into an extra output, so you can put it back in front of the next version:
+
+* `prefix`: `component/`
+
+For other versions `prefix` is empty. It can contain letters, digits, `.`, `_`, `-`, `+`, `@`, and `/`. The action fails
+on any other character. For example, to get the next minor tag of a component:
+
+```yaml
+- uses: actions/checkout@v7
+  with:
+    fetch-depth: 0 # get-previous-tag needs the tags
+- name: 'Get previous tag'
+  id: previoustag
+  uses: "WyriHaximus/github-action-get-previous-tag@v2"
+  with:
+    pattern: 'component/v[0-9]*.[0-9]*.[0-9]*'
+- name: 'Get next versions'
+  id: semvers
+  uses: "WyriHaximus/github-action-next-semvers@v1"
+  with:
+    version: ${{ steps.previoustag.outputs.tag }}
+- name: 'Show the next tag, for example component/v1.3.0'
+  run: echo "${NEXT_TAG}"
+  env:
+    NEXT_TAG: ${{ steps.semvers.outputs.prefix }}${{ steps.semvers.outputs.v_minor }}
+```
 
 ## Example
 
