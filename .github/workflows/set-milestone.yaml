@@ -46,7 +46,7 @@ jobs:
       - name: 'Get next versions'
         if: github.event.pull_request.milestone == null
         id: semvers
-        uses: "WyriHaximus/github-action-next-semvers@master"
+        uses: "WyriHaximus/github-action-next-semvers@8e6354ce83bbf0bf56aef69eebe51898d936e097" # master
         with:
           version: ${{ steps.previoustag.outputs.tag }}
           strict: false
@@ -75,7 +75,7 @@ jobs:
           PREVIOUSTAG: ${{ steps.previoustag.outputs.tag }}
       - name: 'Get Milestones'
         if: github.event.pull_request.milestone == null
-        uses: "WyriHaximus/github-action-get-milestones@master"
+        uses: "WyriHaximus/github-action-get-milestones@264481fc8db95e8e233ac43da8a803a612bcbc56" # master
         id: milestones
         env:
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
@@ -88,7 +88,7 @@ jobs:
       - name: 'Create Milestone'
         if: github.event.pull_request.milestone == null && steps.querymilestone.outputs.number == ''
         id: createmilestone
-        uses: "WyriHaximus/github-action-create-milestone@master"
+        uses: "WyriHaximus/github-action-create-milestone@7fb1fc395ad361a7d0a445467f97d074b7f32af9" # master
         with:
           title: ${{ steps.milestone.outputs.milestone }}
         env:
@@ -108,7 +108,7 @@ jobs:
           QUERY_NUMBER: ${{ steps.querymilestone.outputs.number }}
       - name: 'Set Milestone'
         if: github.event.pull_request.milestone == null
-        uses: "WyriHaximus/github-action-set-milestone@master"
+        uses: "WyriHaximus/github-action-set-milestone@9121691224645139fbafc4b26fa43dfabb06ce95" # master
         with:
           issue_number: ${{ github.event.pull_request.number }}
           milestone_number: ${{ steps.selectmilestone.outputs.number }}
