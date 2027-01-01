@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e8aad1c5d786b8cd47449aa66271bf0d",
+    "content-hash": "4a8f9456841c6df74f3194006fa00d34",
     "packages": [
         {
             "name": "beberlei/assert",
@@ -189,6 +189,166 @@
         }
     ],
     "packages-dev": [
+        {
+            "name": "boundwize/jsonrecast",
+            "version": "1.0.38",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/boundwize/jsonrecast.git",
+                "reference": "4ab84b89df8f275cc3921b7f0532e1a6a529f020"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/boundwize/jsonrecast/zipball/4ab84b89df8f275cc3921b7f0532e1a6a529f020",
+                "reference": "4ab84b89df8f275cc3921b7f0532e1a6a529f020",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "boundwize/pyrameter": "^0.5.4",
+                "boundwize/structarmed": "^0.23.1",
+                "laminas/laminas-coding-standard": "^3.1",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^11.5.58",
+                "rector/rector": "^2.9.4"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Boundwize\\JsonRecast\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Abdul Malik Ikhsan",
+                    "email": "samsonasik@gmail.com",
+                    "homepage": "http://samsonasik.wordpress.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Editable JSON AST with visitor traversal and formatting-preserving printing.",
+            "homepage": "https://github.com/boundwize/jsonrecast",
+            "keywords": [
+                "ast",
+                "formatting",
+                "json",
+                "parser",
+                "refactoring"
+            ],
+            "support": {
+                "issues": "https://github.com/boundwize/jsonrecast/issues",
+                "source": "https://github.com/boundwize/jsonrecast/tree/1.0.38"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/samsonasik",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-11T16:44:57+00:00",
+            "published-time": "2026-12-11T16:45:44+00:00"
+        },
+        {
+            "name": "boundwize/structarmed",
+            "version": "0.25.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/boundwize/structarmed.git",
+                "reference": "d0f751e851c968baf595aff0b3fb9d789d7d66da"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/d0f751e851c968baf595aff0b3fb9d789d7d66da",
+                "reference": "d0f751e851c968baf595aff0b3fb9d789d7d66da",
+                "shasum": ""
+            },
+            "require": {
+                "boundwize/jsonrecast": "^1.0",
+                "composer-runtime-api": "^2.0",
+                "fidry/cpu-core-counter": "^1.5",
+                "nikic/php-parser": "^5.10",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "boundwize/pyrameter": "^0.5",
+                "laminas/laminas-coding-standard": "^3.1",
+                "phpstan/phpstan": "^2.2",
+                "phpunit/phpunit": "^11.5",
+                "rector/rector": "dev-main"
+            },
+            "bin": [
+                "bin/structarmed"
+            ],
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Boundwize\\StructArmed\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Abdul Malik Ikhsan",
+                    "email": "samsonasik@gmail.com",
+                    "homepage": "http://samsonasik.wordpress.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Ultra-fast configurable PHP architecture guards — define your layers and rules, then keep them enforced",
+            "homepage": "https://github.com/boundwize/structarmed",
+            "keywords": [
+                "Enforcement",
+                "analysis",
+                "architecture",
+                "ddd",
+                "dev",
+                "fast",
+                "fixer",
+                "high-performance",
+                "layer",
+                "mvc",
+                "patcher",
+                "performance",
+                "performant",
+                "psr1",
+                "psr12",
+                "psr15",
+                "psr4",
+                "speed",
+                "static analysis",
+                "yagni"
+            ],
+            "support": {
+                "issues": "https://github.com/boundwize/structarmed/issues",
+                "source": "https://github.com/boundwize/structarmed/tree/0.25.3"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/samsonasik",
+                    "type": "github"
+                },
+                {
+                    "url": "https://www.patreon.com/samsonasik",
+                    "type": "patreon"
+                }
+            ],
+            "time": "2027-01-01T06:30:31+00:00",
+            "published-time": "2027-01-01T06:30:53+00:00"
+        },
         {
             "name": "colinodell/json5",
             "version": "v3.1.1",
@@ -3334,16 +3494,16 @@
         },
         {
             "name": "php-parallel-lint/php-console-highlighter",
-            "version": "v1.0.0",
+            "version": "v1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-parallel-lint/PHP-Console-Highlighter.git",
-                "reference": "5b4803384d3303cf8e84141039ef56c8a123138d"
+                "reference": "bb36fea0975586f27817ce8d4765f5a605ea2c8f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-parallel-lint/PHP-Console-Highlighter/zipball/5b4803384d3303cf8e84141039ef56c8a123138d",
-                "reference": "5b4803384d3303cf8e84141039ef56c8a123138d",
+                "url": "https://api.github.com/repos/php-parallel-lint/PHP-Console-Highlighter/zipball/bb36fea0975586f27817ce8d4765f5a605ea2c8f",
+                "reference": "bb36fea0975586f27817ce8d4765f5a605ea2c8f",
                 "shasum": ""
             },
             "require": {
@@ -3355,10 +3515,10 @@
                 "jakub-onderka/php-console-highlighter": "*"
             },
             "require-dev": {
-                "php-parallel-lint/php-code-style": "^2.0",
-                "php-parallel-lint/php-parallel-lint": "^1.0",
+                "php-parallel-lint/php-code-style": "^2.1.0",
+                "php-parallel-lint/php-parallel-lint": "^1.4.0",
                 "php-parallel-lint/php-var-dump-check": "0.*",
-                "phpunit/phpunit": "^4.8.36 || ^5.7.21 || ^6.0 || ^7.0 || ^8.0 || ^9.0"
+                "phpunit/phpunit": "^4.8.36 || ^5.7.21 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.1"
             },
             "type": "library",
             "autoload": {
@@ -3375,15 +3535,19 @@
                     "name": "Jakub Onderka",
                     "email": "acci@acci.cz",
                     "homepage": "http://www.acci.cz/"
+                },
+                {
+                    "name": "Contributors",
+                    "homepage": "https://github.com/php-parallel-lint/PHP-Console-Highlighter/graphs/contributors"
                 }
             ],
             "description": "Highlight PHP code in terminal",
             "support": {
                 "issues": "https://github.com/php-parallel-lint/PHP-Console-Highlighter/issues",
-                "source": "https://github.com/php-parallel-lint/PHP-Console-Highlighter/tree/v1.0.0"
+                "source": "https://github.com/php-parallel-lint/PHP-Console-Highlighter/tree/v1.0.1"
             },
-            "time": "2022-02-18T08:23:19+00:00",
-            "published-time": "2022-02-18T12:17:30+00:00"
+            "time": "2026-12-28T05:54:31+00:00",
+            "published-time": "2026-12-28T05:59:51+00:00"
         },
         {
             "name": "php-parallel-lint/php-parallel-lint",
@@ -5670,16 +5834,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.7.0",
+            "version": "14.7.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "230cfdb723b368f9447e52d923ca5b87d5b8540e"
+                "reference": "f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/230cfdb723b368f9447e52d923ca5b87d5b8540e",
-                "reference": "230cfdb723b368f9447e52d923ca5b87d5b8540e",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c",
+                "reference": "f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c",
                 "shasum": ""
             },
             "require": {
@@ -5697,7 +5861,7 @@
                 "sebastian/version": "^7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5.4"
+                "phpunit/phpunit": "^13.5.6"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -5735,7 +5899,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.0"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.3"
             },
             "funding": [
                 {
@@ -5751,8 +5915,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-22T12:25:22+00:00",
-            "published-time": "2026-12-22T12:28:51+00:00"
+            "time": "2026-12-29T05:16:29+00:00",
+            "published-time": "2026-12-29T05:20:35+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -6053,16 +6217,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "13.5.5",
+            "version": "13.5.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "a2cdcf8075540c754c30e74dfa1bb0d42713dca5"
+                "reference": "ccc1b6a882b5cc684ea992cd5b82e2e3c07b8c32"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/a2cdcf8075540c754c30e74dfa1bb0d42713dca5",
-                "reference": "a2cdcf8075540c754c30e74dfa1bb0d42713dca5",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/ccc1b6a882b5cc684ea992cd5b82e2e3c07b8c32",
+                "reference": "ccc1b6a882b5cc684ea992cd5b82e2e3c07b8c32",
                 "shasum": ""
             },
             "require": {
@@ -6075,7 +6239,7 @@
                 "phar-io/manifest": "^2.0.4",
                 "phar-io/version": "^3.2.1",
                 "php": ">=8.4.1",
-                "phpunit/php-code-coverage": "^14.7.0",
+                "phpunit/php-code-coverage": "^14.7.3",
                 "phpunit/php-file-iterator": "^7.0.2",
                 "phpunit/php-invoker": "^7.0.0",
                 "phpunit/php-text-template": "^6.0.1",
@@ -6087,13 +6251,13 @@
                 "sebastian/exporter": "^8.2.1",
                 "sebastian/file-filter": "^1.0",
                 "sebastian/git-state": "^1.1",
-                "sebastian/global-state": "^9.0.1",
+                "sebastian/global-state": "^9.0.3",
                 "sebastian/object-enumerator": "^8.1.0",
                 "sebastian/recursion-context": "^8.0.1",
                 "sebastian/type": "^7.0.2",
                 "sebastian/version": "^7.1.0",
                 "sebastian/version-requirement": "^1.0.0",
-                "staabm/side-effects-detector": "^1.0.5"
+                "staabm/side-effects-detector": "^1.0.6"
             },
             "bin": [
                 "phpunit"
@@ -6133,7 +6297,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.5"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.7"
             },
             "funding": [
                 {
@@ -6141,8 +6305,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-22T13:21:38+00:00",
-            "published-time": "2026-12-22T13:25:06+00:00"
+            "time": "2026-12-29T06:18:20+00:00",
+            "published-time": "2026-12-29T06:20:32+00:00"
         },
         {
             "name": "psr/clock",
@@ -6374,21 +6538,21 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.9.7",
+            "version": "2.9.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "f6376070f17ac83465b97651d9645b9860dbac0c"
+                "reference": "b91fcfdf0819f67745cba0f46b90e5f88ea0f438"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/f6376070f17ac83465b97651d9645b9860dbac0c",
-                "reference": "f6376070f17ac83465b97651d9645b9860dbac0c",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/b91fcfdf0819f67745cba0f46b90e5f88ea0f438",
+                "reference": "b91fcfdf0819f67745cba0f46b90e5f88ea0f438",
                 "shasum": ""
             },
             "require": {
                 "php": "^7.4|^8.0",
-                "phpstan/phpstan": "^2.4"
+                "phpstan/phpstan": "^2.4.1"
             },
             "conflict": {
                 "driftingly/rector-laravel": "*",
@@ -6421,7 +6585,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.9.7"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.8"
             },
             "funding": [
                 {
@@ -6429,8 +6593,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-18T15:21:15+00:00",
-            "published-time": "2026-12-18T15:21:22+00:00"
+            "time": "2026-12-28T14:02:24+00:00",
+            "published-time": "2026-12-28T14:02:31+00:00"
         },
         {
             "name": "revolt/event-loop",
@@ -7553,26 +7717,26 @@
         },
         {
             "name": "sebastian/global-state",
-            "version": "9.0.1",
+            "version": "9.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/global-state.git",
-                "reference": "ba68ba79da690cf7eddefd3ce5b78b20b9ba9945"
+                "reference": "4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/ba68ba79da690cf7eddefd3ce5b78b20b9ba9945",
-                "reference": "ba68ba79da690cf7eddefd3ce5b78b20b9ba9945",
+                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946",
+                "reference": "4ea9e9a1af3cdab9ed0129c6e96fe10af5e0a946",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4",
-                "sebastian/object-reflector": "^6.0",
-                "sebastian/recursion-context": "^8.0"
+                "sebastian/object-reflector": "^6.1.0",
+                "sebastian/recursion-context": "^8.0.1"
             },
             "require-dev": {
                 "ext-dom": "*",
-                "phpunit/phpunit": "^13.1.13"
+                "phpunit/phpunit": "^13.5.5"
             },
             "type": "library",
             "extra": {
@@ -7603,7 +7767,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/global-state/issues",
                 "security": "https://github.com/sebastianbergmann/global-state/security/policy",
-                "source": "https://github.com/sebastianbergmann/global-state/tree/9.0.1"
+                "source": "https://github.com/sebastianbergmann/global-state/tree/9.0.3"
             },
             "funding": [
                 {
@@ -7617,14 +7781,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/global-state",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-06-01T15:11:33+00:00",
-            "published-time": "2026-06-01T15:20:45+00:00"
+            "time": "2026-12-25T11:13:07+00:00",
+            "published-time": "2026-12-25T11:15:26+00:00"
         },
         {
             "name": "sebastian/lines-of-code",
@@ -8574,16 +8734,16 @@
         },
         {
             "name": "squizlabs/php_codesniffer",
-            "version": "4.0.4",
+            "version": "4.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPCSStandards/PHP_CodeSniffer.git",
-                "reference": "bbdc3d0532623e21838b7041a4364383a8126f96"
+                "reference": "015fb144fffd383ef6925a8dd9d676198547f482"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/bbdc3d0532623e21838b7041a4364383a8126f96",
-                "reference": "bbdc3d0532623e21838b7041a4364383a8126f96",
+                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/015fb144fffd383ef6925a8dd9d676198547f482",
+                "reference": "015fb144fffd383ef6925a8dd9d676198547f482",
                 "shasum": ""
             },
             "require": {
@@ -8654,8 +8814,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-08-06T02:45:27+00:00",
-            "published-time": "2026-08-06T02:57:35+00:00"
+            "time": "2026-12-31T15:24:49+00:00",
+            "published-time": "2026-12-31T15:33:05+00:00"
         },
         {
             "name": "staabm/phpstan-psr3",
@@ -11415,34 +11575,35 @@
         },
         {
             "name": "wyrihaximus/qa-tooling-wrapper",
-            "version": "2.9.0",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/php-qa-tooling-wrapper.git",
-                "reference": "1f0afd40736880442b164c57c90ce5a221a19574"
+                "reference": "1ace5e0e4d831d3a2b47d483f673ce7f55847f6b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/php-qa-tooling-wrapper/zipball/1f0afd40736880442b164c57c90ce5a221a19574",
-                "reference": "1f0afd40736880442b164c57c90ce5a221a19574",
+                "url": "https://api.github.com/repos/WyriHaximus/php-qa-tooling-wrapper/zipball/1ace5e0e4d831d3a2b47d483f673ce7f55847f6b",
+                "reference": "1ace5e0e4d831d3a2b47d483f673ce7f55847f6b",
                 "shasum": ""
             },
             "require": {
+                "boundwize/structarmed": "^0.25.3",
                 "ergebnis/composer-normalize": "^2.59.0",
                 "ergebnis/phpunit-slow-test-detector": "^2.29.0",
                 "icanhazstring/composer-unused": "^0.9.9",
-                "infection/infection": "^0.35.15",
+                "infection/infection": "^0.35.16",
                 "maglnet/composer-require-checker": "^4.17.0",
                 "mockery/mockery": "^1.6.15",
                 "php": "^8.4",
-                "php-parallel-lint/php-console-highlighter": "^1.0.0",
+                "php-parallel-lint/php-console-highlighter": "^1.0.1",
                 "php-parallel-lint/php-parallel-lint": "^1.4.0",
-                "phpstan/phpstan": "^2.4.0",
-                "phpunit/phpunit": "^13.5.2",
-                "rector/rector": "^2.9.4",
+                "phpstan/phpstan": "^2.4.1",
+                "phpunit/phpunit": "^13.5.7",
+                "rector/rector": "^2.9.8",
                 "roave/backward-compatibility-check": "^8.27.0",
                 "shipmonk/coverage-guard": "^1.2.0",
-                "squizlabs/php_codesniffer": "^4.0.4",
+                "squizlabs/php_codesniffer": "^4.0.5",
                 "wyrihaximus/coding-standard": "^4.6.0"
             },
             "conflict": {
@@ -11455,7 +11616,7 @@
                 "sanmai/pipeline": "<7.9"
             },
             "require-dev": {
-                "wyrihaximus/makefiles": "^0.16.2"
+                "wyrihaximus/makefiles": "^0.16.4"
             },
             "type": "library",
             "extra": {
@@ -11481,7 +11642,7 @@
             "description": "🌯 QA tooling wrapper for `wyrihaximus/test-utilities`",
             "support": {
                 "issues": "https://github.com/WyriHaximus/php-qa-tooling-wrapper/issues",
-                "source": "https://github.com/WyriHaximus/php-qa-tooling-wrapper/tree/2.9.0"
+                "source": "https://github.com/WyriHaximus/php-qa-tooling-wrapper/tree/3.0.0"
             },
             "funding": [
                 {
@@ -11489,8 +11650,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-13T07:22:07+00:00",
-            "published-time": "2026-12-13T07:22:50+00:00"
+            "time": "2027-01-01T15:03:24+00:00",
+            "published-time": "2027-01-01T15:04:22+00:00"
         },
         {
             "name": "wyrihaximus/rector-config",
@@ -11539,17 +11700,75 @@
             "published-time": "2026-08-08T14:19:00+00:00"
         },
         {
-            "name": "wyrihaximus/test-utilities",
-            "version": "14.10.0",
+            "name": "wyrihaximus/structarmed-config",
+            "version": "0.2.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/WyriHaximus/php-test-utilities.git",
-                "reference": "301b4bc9ff61da756aabbb5dd60633de315cbfd0"
+                "url": "https://github.com/WyriHaximus/php-structarmed-config.git",
+                "reference": "0c821833ceda0e81f0776213371401e31ed42522"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/php-test-utilities/zipball/301b4bc9ff61da756aabbb5dd60633de315cbfd0",
-                "reference": "301b4bc9ff61da756aabbb5dd60633de315cbfd0",
+                "url": "https://api.github.com/repos/WyriHaximus/php-structarmed-config/zipball/0c821833ceda0e81f0776213371401e31ed42522",
+                "reference": "0c821833ceda0e81f0776213371401e31ed42522",
+                "shasum": ""
+            },
+            "require": {
+                "boundwize/structarmed": "^0.25.3",
+                "nikic/php-parser": "^5.10",
+                "php": "^8.4"
+            },
+            "require-dev": {
+                "mammatus/cron-attributes": "^2.0.1",
+                "mammatus/cron-contracts": "^1.0.1",
+                "mammatus/queue-attributes": "^0.2.0",
+                "mammatus/queue-contracts": "^0.1.0",
+                "wyrihaximus/makefiles": "^0.16.4",
+                "wyrihaximus/qa-tooling-wrapper": "^2.9.0",
+                "wyrihaximus/rector-config": "^1.0.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "WyriHaximus\\StructArmed\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Cees-Jan Kiewiet",
+                    "email": "ceesjank@gmail.com"
+                }
+            ],
+            "description": "🏛️ StructArmed configuration tooling",
+            "support": {
+                "issues": "https://github.com/WyriHaximus/php-structarmed-config/issues",
+                "source": "https://github.com/WyriHaximus/php-structarmed-config/tree/0.2.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/WyriHaximus",
+                    "type": "github"
+                }
+            ],
+            "time": "2027-01-01T14:49:25+00:00",
+            "published-time": "2027-01-01T14:50:18+00:00"
+        },
+        {
+            "name": "wyrihaximus/test-utilities",
+            "version": "15.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/WyriHaximus/php-test-utilities.git",
+                "reference": "7e5b4906fada246ffc24f7b01c4cee58803bdd9d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/WyriHaximus/php-test-utilities/zipball/7e5b4906fada246ffc24f7b01c4cee58803bdd9d",
+                "reference": "7e5b4906fada246ffc24f7b01c4cee58803bdd9d",
                 "shasum": ""
             },
             "require": {
@@ -11557,10 +11776,11 @@
                 "ext-hash": "^8.4",
                 "ext-json": "^8.4",
                 "php": "^8.4",
-                "phpunit/phpunit": "^13.5.2",
-                "wyrihaximus/phpstan-rules-wrapper": "^14.11.0",
-                "wyrihaximus/qa-tooling-wrapper": "^2.9.0",
-                "wyrihaximus/rector-config": "^1.0.0"
+                "phpunit/phpunit": "^13.5.7",
+                "wyrihaximus/phpstan-rules-wrapper": "^14.12.0",
+                "wyrihaximus/qa-tooling-wrapper": "^3.0.0",
+                "wyrihaximus/rector-config": "^1.0.0",
+                "wyrihaximus/structarmed-config": "^0.2.0"
             },
             "conflict": {
                 "beberlei/assert": "<3.3.4",
@@ -11572,7 +11792,7 @@
                 "wyrihaximus/makefiles": "<0.5.0"
             },
             "require-dev": {
-                "wyrihaximus/makefiles": "^0.16.2"
+                "wyrihaximus/makefiles": "^0.16.4"
             },
             "suggest": {
                 "wyrihaximus/async-test-utilities": "The recommended addition to this package when building ReactPHP packages and projects.",
@@ -11605,7 +11825,7 @@
             "description": "🛠️ Test utilities for api-clients packages",
             "support": {
                 "issues": "https://github.com/WyriHaximus/php-test-utilities/issues",
-                "source": "https://github.com/WyriHaximus/php-test-utilities/tree/14.10.0"
+                "source": "https://github.com/WyriHaximus/php-test-utilities/tree/15.0.0"
             },
             "funding": [
                 {
@@ -11613,8 +11833,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-13T07:39:06+00:00",
-            "published-time": "2026-12-13T07:43:43+00:00"
+            "time": "2027-01-01T15:50:54+00:00",
+            "published-time": "2027-01-01T15:55:47+00:00"
         },
         {
             "name": "yamadashy/phpstan-friendly-formatter",
