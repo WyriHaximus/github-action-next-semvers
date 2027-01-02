@@ -112,7 +112,7 @@ jobs:
 
 ## License
 
-Copyright 2026 [Cees-Jan Kiewiet](http://wyrihaximus.net/)
+Copyright 2027 [Cees-Jan Kiewiet](http://wyrihaximus.net/)
 
 <!-- vale proselint.CurlyQuotes = NO -->
 <!-- vale write-good = NO -->

@@ -446,6 +446,7 @@ StreamBucket
 StringValue
 Stringable
 Struct
+StructArmed
 Syntax
 TEMPORARY_REDIRECT
 TOO_EARLY
@@ -3495,6 +3496,7 @@ strtolower
 strtotime
 strtoupper
 strtr
+structarmed
 strval
 subagent
 subagents

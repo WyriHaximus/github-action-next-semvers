@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e8aad1c5d786b8cd47449aa66271bf0d",
+    "content-hash": "7a55cd7acc13fbe428a8e90067287904",
     "packages": [
         {
             "name": "beberlei/assert",
@@ -11234,16 +11234,16 @@
         },
         {
             "name": "wyrihaximus/makefiles",
-            "version": "0.16.4",
+            "version": "0.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/Makefiles.git",
-                "reference": "d2161f29aab470dca839ce746d5e6ff85300ec6a"
+                "reference": "d7c39d4018d01e147187b3bf0d236a3b07cae4a5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/d2161f29aab470dca839ce746d5e6ff85300ec6a",
-                "reference": "d2161f29aab470dca839ce746d5e6ff85300ec6a",
+                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/d7c39d4018d01e147187b3bf0d236a3b07cae4a5",
+                "reference": "d7c39d4018d01e147187b3bf0d236a3b07cae4a5",
                 "shasum": ""
             },
             "require": {
@@ -11255,7 +11255,7 @@
                 "infection/infection": "<0.32.0"
             },
             "require-dev": {
-                "wyrihaximus/test-utilities": "^14.10.0"
+                "wyrihaximus/test-utilities": "^15.0.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -11284,7 +11284,7 @@
             "description": "🧱 Makefile building blocks",
             "support": {
                 "issues": "https://github.com/WyriHaximus/Makefiles/issues",
-                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.4"
+                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.17.0"
             },
             "funding": [
                 {
@@ -11292,8 +11292,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T06:33:02+00:00",
-            "published-time": "2026-12-17T06:34:04+00:00"
+            "time": "2027-01-02T00:03:31+00:00",
+            "published-time": "2027-01-02T10:33:37+00:00"
         },
         {
             "name": "wyrihaximus/phpstan-no-safe",
